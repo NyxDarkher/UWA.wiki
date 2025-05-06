@@ -12,5 +12,5 @@ This is your space, created exclusively to centralize the most important informa
 * [CP Run Information](https://github.com/NyxDarkher/UWA/wiki/06.-CP-Run-Information)
 * [Events: Ancient / GB](https://github.com/NyxDarkher/UWA/wiki/07.-Events:-Ancient)
 * [Events: Ragnarok](https://github.com/NyxDarkher/UWA/wiki/08.-Events:-Ragnarok)
-* Events: Olympus
+* [Events: Olympus](https://github.com/NyxDarkher/UWA/wiki/09.-Events:-Olympus)
 * Honors and Achievements
