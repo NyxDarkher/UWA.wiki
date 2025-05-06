@@ -11,6 +11,6 @@ This is your space, created exclusively to centralize the most important informa
 * [Chest Tracker (refreshed weekly)](https://github.com/NyxDarkher/UWA/wiki/05.-Chest-Tracker-(refreshed-weekly))
 * [CP Run Information](https://github.com/NyxDarkher/UWA/wiki/06.-CP-Run-Information)
 * [Events: Ancient / GB](https://github.com/NyxDarkher/UWA/wiki/07.-Events:-Ancient)
-* Events: Ragnarok
+* [Events: Ragnarok](https://github.com/NyxDarkher/UWA/wiki/08.-Events:-Ragnarok)
 * Events: Olympus
 * Honors and Achievements
