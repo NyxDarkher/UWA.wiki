@@ -10,7 +10,7 @@ This is your space, created exclusively to centralize the most important informa
 * [UWA Bank Information](https://github.com/NyxDarkher/UWA/wiki/UWA-Bank-Information)
 * [Chest Tracker (refreshed weekly)](https://github.com/NyxDarkher/UWA/wiki/05.-Chest-Tracker-(refreshed-weekly))
 * [CP Run Information](https://github.com/NyxDarkher/UWA/wiki/06.-CP-Run-Information)
-* Events: Ancient / GB / Tin Men
+* [Events: Ancient / GB](https://github.com/NyxDarkher/UWA/wiki/07.-Events:-Ancient)
 * Events: Ragnarok
 * Events: Olympus
 * Honors and Achievements
