@@ -5,8 +5,8 @@ This is your space, created exclusively to centralize the most important informa
 **Here you will find:**
 
 * [History of the Clan](https://github.com/NyxDarkher/UWA/wiki/01.-History-of-the-Clan)
+* [Clan Rules](https://github.com/NyxDarkher/UWA/wiki/02.-Clan-Rules)
 * Clan Chats
-* Clan Rules
 * Bank Information
 * Chest Tracker (refreshed weekly)
 * CP Run Information
