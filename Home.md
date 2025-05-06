@@ -7,7 +7,7 @@ This is your space, created exclusively to centralize the most important informa
 * [History of the Clan](https://github.com/NyxDarkher/UWA/wiki/01.-History-of-the-Clan)
 * [Clan Rules](https://github.com/NyxDarkher/UWA/wiki/02.-Clan-Rules)
 * [Clan Chats](https://github.com/NyxDarkher/UWA/wiki/03.-Clan-Chats)
-* UWA Bank Information
+* [UWA Bank Information](https://github.com/NyxDarkher/UWA/wiki/UWA-Bank-Information)
 * Chest Tracker (refreshed weekly)
 * CP Run Information
 * Events: Ancient / GB / Tin Men
