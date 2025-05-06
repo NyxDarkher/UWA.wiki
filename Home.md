@@ -4,7 +4,7 @@ This is your space, created exclusively to centralize the most important informa
 
 **Here you will find:**
 
-* History of the Clan
+* [History of the Clan](https://github.com/NyxDarkher/UWA/wiki/01.-History-of-the-Clan)
 * Clan Chats
 * Clan Rules
 * Bank Information
