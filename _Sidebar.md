@@ -1,1 +1,6 @@
-![UWA](https://github.com/user-attachments/assets/a572b9b4-7006-4777-9c9f-8363db0f9f4c)
+
+![GODSKY-UWA-II](https://github.com/user-attachments/assets/489a0820-9d18-4f6a-8404-305f4244fe83)
+
+- Founded on April 5th, 2024, under the clan tag [SKY]
+- Merged with [GOD] in 2025
+- The birth of [UWA] United Warriors Alpha
