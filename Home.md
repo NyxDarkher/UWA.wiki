@@ -4,6 +4,7 @@ This is your space, created exclusively to centralize the most important informa
 
 **Here you will find:**
 
+0. Game Tips 
 1. [History of the Clan](https://github.com/NyxDarkher/UWA/wiki/01.-History-of-the-Clan)
 2. [Clan Rules](https://github.com/NyxDarkher/UWA/wiki/02.-Clan-Rules)
 3. [Clan Chats](https://github.com/NyxDarkher/UWA/wiki/03.-Clan-Chats)
