@@ -10,7 +10,7 @@ This is your space, created exclusively to centralize the most important informa
 3. [Clan Chats](https://github.com/NyxDarkher/UWA/wiki/03.-Clan-Chats)
 4. [UWA Bank Information](https://github.com/NyxDarkher/UWA/wiki/04.-UWA-Bank-Information)
 5. [Chest Tracker (refreshed weekly)](https://github.com/NyxDarkher/UWA/wiki/05.-Chest-Tracker-(refreshed-weekly))
-6. [CP Run Information](https://github.com/NyxDarkher/UWA/wiki/06.-CP-Run-Information)
+6. [UWA CP Project](https://github.com/NyxDarkher/UWA/wiki/06.-CP-Run-Information)
 7. [Events: Ancient / GB](https://github.com/NyxDarkher/UWA/wiki/07.-Events:-Ancient)
 8. [Events: Ragnarok](https://github.com/NyxDarkher/UWA/wiki/08.-Events:-Ragnarok)
 9. [Events: Olympus](https://github.com/NyxDarkher/UWA/wiki/09.-Events:-Olympus)
